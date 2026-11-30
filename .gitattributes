@@ -1,0 +1,7 @@
+# Mantiene el historial consistente entre Windows, GitHub y otros sistemas.
+* text=auto
+*.sql text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.svg text eol=lf

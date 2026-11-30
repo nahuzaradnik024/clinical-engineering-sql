@@ -1,0 +1,18 @@
+# Archivos generados localmente
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+
+# Material de respaldo o de entrega academica que duplica el codigo fuente
+respaldos/
+entrega/
+grabacion/
+para-codespace.zip
+
+# Configuracion del editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
