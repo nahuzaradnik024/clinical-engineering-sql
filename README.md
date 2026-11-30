@@ -23,8 +23,6 @@ automatizadas de integridad.
 - Pruebas reproducibles que reconstruyen la base en memoria y verifican reglas
   válidas e inválidas.
 
-Para la entrega del curso, usar los cuatro archivos de `entrega/`. El enlace del video debe completarse en `entrega/DESIGN.md`. La preparación y los comandos están en `GUIA-VIDEO.md`; `grabacion/` contiene los ejemplos para mostrar. Los demás archivos se conservan como material de desarrollo y respaldo.
-
 ## Ejecución rápida
 
 Requisitos: Python 3 (solo biblioteca estándar) y, de forma opcional, la consola
@@ -109,12 +107,6 @@ Las reglas usan CHECK, UNIQUE, claves foráneas y triggers. Las pruebas incluyen
 - Sin validación de rangos clínicos ni eficacia. Revisar la configuración con documentación técnica antes de incorporar equipos reales.
 - La integridad temporal de órdenes respecto del alta/baja del equipo no se controla todavía; sí se controla el orden de sus propias fechas.
 
-## Pendiente para entregar
-
-1. Revisar personalmente DESIGN.md y el SQL, y resolver la compatibilidad de la asistencia de IA con la política del curso (ver REVISION-ENTREGA.md).
-2. Grabar y publicar el video de hasta tres minutos; colocar su URL en DESIGN.md.
-3. Llevar los archivos a CS50, completar formulario y submit50, y comprobar la calificación.
-
 DESIGN.md y el diagrama incorporado ya están preparados. queries.sql contiene
 las operaciones de demostración completas. Las demostraciones requieren el dataset
 ficticio y terminan en ROLLBACK; no volver a ejecutar el script a ciegas contra
@@ -130,6 +122,5 @@ programadas y mediciones de un ciclo por tiempo/parámetro. EXPLAIN QUERY PLAN
 confirma que las consultas de ejemplo los usan. No se midió una mejora de tiempo
 con este dataset pequeño; las vistas no son necesarias para estos ejemplos.
 
-Las pruebas locales pasaron; no se realizó envío ni validación oficial de CS50.
-Consigna: https://cs50.harvard.edu/sql/project/
-Python analítico, stock y ocupación de camas quedan para ampliaciones futuras.
+Las pruebas locales pasaron. Python analítico, stock y ocupación de camas quedan
+como posibles ampliaciones futuras.
