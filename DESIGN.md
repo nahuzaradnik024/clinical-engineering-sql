@@ -6,8 +6,6 @@ By **Nahuel Zaradnik**
 
 GitHub: `nahuzaradnik024` · edX: `walter_zaradnik` · Córdoba, Argentina
 
-Video overview: **Agregar aquí el enlace del video**
-
 ## Scope
 
 Esta base de datos SQLite organiza el equipamiento de una institución de salud ficticia desde la perspectiva de Ingeniería Clínica. Su propósito es responder qué equipos existen, dónde se encuentran, por qué sectores pasaron, qué mantenimiento recibieron y durante qué períodos estuvieron fuera de servicio. Para los esterilizadores incorpora además ejecuciones de ciclos y lecturas de parámetros a lo largo del tiempo. Estas preguntas relacionan el inventario con la actividad del equipo, sin convertir el proyecto en un sistema hospitalario completo.
